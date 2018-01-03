@@ -1,5 +1,3 @@
-# Lista de funcionalidades
-
 * Ver conversacion
 * Ver lista de contactos
 * Alta contacto
